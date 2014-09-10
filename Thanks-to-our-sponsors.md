@@ -1,0 +1,10 @@
+The AGM and hackday would not have been possible if it were not for the support of our sponsors.
+
+First of all, thanks to our main sponsor Maudsley Digital, who provided the venue and much of the catering.
+
+Microsoft Research have provided cloud passes for everyone attending the hackday, and tablets for hackday prizes. 
+
+Thanks to Github for sponsoring the pre-hack dinner and for providing, what they describe as, "swag" for all hackday participants.
+
+Fitbit UK have provided Fitbits for data collection and some for prizes too.
+
