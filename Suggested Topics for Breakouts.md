@@ -5,3 +5,6 @@
 * Who's in charge of university research computing infrastructure?
 * How do you share code with others - and other RSEs?
 * If you don't write papers, how should your university recognise your work?
+* What programming techniques should we be using in scientific software? What should we avoid?
+* Central teams vs one RSE in every department?
+* How do we teach programming to researchers?
