@@ -9,4 +9,4 @@
 * Central teams vs one RSE in every department?
 * How do we teach programming to researchers?
 * What kind of training support or initiatives would you like to see. What topics need more attention and at what skill level?
-
+* How are RSEs best embedded in the research institutions? Central team? One per department? ..
