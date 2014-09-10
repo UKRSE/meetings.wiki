@@ -1,4 +1,6 @@
 * Jenkins - James Hetherington
 * Introduction to Github - Amos Folarin
+* Intro to Linux Containers & Docker - Cass Johnston
 * Vagrant - James Hetherington or someone else...
 * Dexy - James Hetherington or someone else please!
+
