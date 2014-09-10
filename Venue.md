@@ -2,8 +2,6 @@ The AGM will be taking place at [ORTUS - Maudsley Learning Centre](http://www.ma
 
 Address:
 
-82-96 Grove Lane
-
-London
-
-SE58SN 
+>82-96 Grove Lane
+>London
+>SE58SN 
