@@ -8,3 +8,4 @@ Thanks to Github for sponsoring the pre-hack dinner and for providing, what they
 
 Fitbit UK have provided Fitbits for data collection and some for prizes too.
 
+Thanks to all our sponsors for making the AGM and hackday possible!
