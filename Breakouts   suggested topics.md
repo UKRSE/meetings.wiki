@@ -10,3 +10,4 @@
 * How do we teach programming to researchers?
 * What kind of training support or initiatives would you like to see. What topics need more attention and at what skill level?
 * How are RSEs best embedded in the research institutions? Central team? One per department? ..
+* What can we do as a community to help RSEs write better code, develop their skills?
