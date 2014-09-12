@@ -2,6 +2,8 @@ The AGM and hackday would not have been possible if it were not for the support 
 
 First of all, thanks to our main sponsor Maudsley Digital, who provided the venue and much of the catering.
 
+We'd also like to thank Bioinformatics group at the Biomedical Research Centre at the Institute of Psychiatry.
+ 
 Microsoft Research have provided cloud passes for everyone attending the hackday, and tablets for hackday prizes. 
 
 Thanks to Github for sponsoring the pre-hack dinner and for providing, what they describe as, "swag" for all hackday participants.
