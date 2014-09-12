@@ -10,4 +10,6 @@ Thanks to Github for sponsoring the pre-hack dinner and for providing, what they
 
 Fitbit UK have provided Fitbits for data collection and some for prizes too.
 
+Finally, the Software Sustainability Institute has provided resources for the organisation and running of the RSE Community, the AGM and hackday.
+
 Thanks to all our sponsors for making the AGM and hackday possible!
