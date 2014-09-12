@@ -24,14 +24,14 @@ In this session, we will hear back from the discussions that took place during b
 
 14.40-15.00: Coffee break
 
-15.00-15.40: Cloud session with Microsoft Research and Google
+15.00-16.00: Cloud session with Microsoft Research and Google
 
-15.40-16.40: Breakout sessions 2
+16.00-17.00: Breakout sessions 2
 
-16.40-17.00: Reporting back session 2
+17.00-17.30: Reporting back session 2
 
 In this session, we will hear back from the discussions that took place during breakout session 2.
 
-17.00-17.15: Final thoughts and election update
+17.30-17.40: Final thoughts and election update
 
 18.00-19.00: Start of hackday, pizzas and pitches.
