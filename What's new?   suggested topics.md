@@ -4,3 +4,4 @@
 * Vagrant - James Hetherington or someone else...
 * Dexy - James Hetherington or someone else please!
 * Making life easier for RSEs with Software Carpentry - Aleksandra Pawlik
+* Building Agent-based systems in Java with JADE - Zina Ibrahim
