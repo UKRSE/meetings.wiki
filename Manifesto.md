@@ -33,3 +33,13 @@ Winning such grants should be contribute towards career progression within HEIs.
 RSEs are the best people to teach software practices to researchers.
 8. Consultancy and advice into grants.
 
+So far contributing:
+
+Robert Haines
+Dirk Gorrisen
+Johnathan Boyle
+Chris Canaam
+Mark Stillwell
+Chris Webb
+James Hetherington
+Simon Hettrick.
