@@ -1,18 +1,27 @@
-Name of Chair: 
+Name of Chair: Matt Clarkson
 
 Name of Scribe: Cass Johnston
 
-Attendees: Cass Johnston, Amos Folarin, Chris Cannam, Charles Roberts, Adam Whitney, Mat Clarkson, Mark Johnson, Chris Webb
+Attendees: Cass Johnston, Amos Folarin, Chris Cannam, Charles Roberts, Adam Whitney, Matt Clarkson, Mark Johnson, Chris Webb
 
-What are the five most important things learnt during this discussion: 
+## What are the five most important things learnt during this discussion: 
 
-1
-2
-3
-4
-5
 
-What are the problems, and are there solutions?
+## What are the problems, and are there solutions?
+
+
+### SUMMARY:
+
+Research software engineers need to be in a research group because it's impossible to cover all specialisms centrally. 
+
+But there are benefits to centralisation  - generic functions could be centralised, fundamental software engineering, code evaluation, optimisation, training, knowledge transfer, standard stats / analysis algorithms, central point of contact. 
+
+Infrastructure-wise, shared infrastructure is fine as long as it's run by people who understand the research mindset - typically not cental IT. Generic services like version control etc. as support for embedded devs would be useful. 
+
+Self-service cloud type provision for generic things like websites etc would be good. Also consultancy for purchasing external development projects. 
+
+
+NOTES
 
 Options - National IT - eg. meterology etc. local to group, central IT services.
 
@@ -44,23 +53,14 @@ Software engineering as a central or embedded thing? How can a central service c
 Self-service stuff for technically people?
 
 
-SUMMARY:
 
-Research software engineers need to be in a research group because it's impossible to cover all specialisms centrally. 
 
-But there are benefits to centralisation  - generic functions could be centralised, fundamental software engineering, code evaluation, optimisation, training, knowledge transfer, standard stats / analysis algorithms, central point of contact. 
-
-Infrastructure-wise, shared infrastructure is fine as long as it's run by people who understand the research mindset - typically not cental IT. Generic services like version control etc. as support for embedded devs would be useful. 
-
-Self-service cloud type provision for generic things like websites etc would be good. Also consultancy for purchasing external development projects. 
+## What further work could be done, and who should do it?
 
 
 
-What further work could be done, and who should do it?
-
-
-
-Are there any useful resources that people should know about?
+## Are there any useful resources that people should know about?
 
 http://it.ox.ac.uk
+
 http://blogs.it.ox.ac.uk/acit-rs-team/
