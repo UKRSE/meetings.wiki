@@ -6,7 +6,7 @@ If you want a particular role or roles, please note it here.
 * Mark Johnson - mark.johnson@it.ox.ac.uk Web Person
 * Dirk Gorissen - dgorissen@gmail.com - Without Portfolio
 * Mark Stillwell - As needed.
-* Rob Haines - without P.
+* Rob Haines - web or without P.
 
 Available Roles
 
