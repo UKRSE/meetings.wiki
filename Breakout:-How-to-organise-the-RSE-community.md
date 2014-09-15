@@ -1,5 +1,6 @@
 # Topic: How to organise the RSE community
 
+Notes from the discussion that took place on how the RSE community should be organised.
 - Chair: James Hethrington
 - Scribe: Dirk Gorissen
 
