@@ -24,7 +24,7 @@ In this session, we will hear back from the discussions that took place during b
 
 14.40-15.00: Coffee break
 
-15.00-16.00: Cloud session with Microsoft Research and Google
+15.00-16.00: Cloud session with Microsoft Research, Amazon and Google
 
 16.00-17.00: Breakout sessions 2
 
