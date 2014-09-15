@@ -39,3 +39,6 @@ What further work could be done, and who should do it?
 
 
 Are there any useful resources that people should know about?
+
+
+[Software Methodology Breakout Session](https://docs.google.com/document/d/1F4uENGXGpUR03wYPwjyUl7NdA7i0z65nfkoE3akRADY/edit#heading=h.rpm9bo4h9s3z)
