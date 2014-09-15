@@ -62,3 +62,5 @@ What further work could be done, and who should do it?
 
 Are there any useful resources that people should know about?
 
+http://it.ox.ac.uk
+http://blogs.it.ox.ac.uk/acit-rs-team/
