@@ -51,7 +51,6 @@ Software engineering as a central or embedded thing? How can a central service c
 Wrap common functions up in VMs or containers and enable self-service?
 
 
-
 ## Are there any useful resources that people should know about?
 
 **University of Oxford IT research support**
