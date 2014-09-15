@@ -4,6 +4,7 @@ If you want a particular role or roles, please note it here.
 
 * James Hetherington - j.hetherington@ucl.ac.uk Chair or Without Portfolio
 * Mark Johnson - mark.johnson@it.ox.ac.uk Web Person
+* Dirk Gorissen - dgorissen@gmail.com - Without Portfolio
 
 Available Roles
 
