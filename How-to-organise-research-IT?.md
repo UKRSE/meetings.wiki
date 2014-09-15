@@ -54,6 +54,8 @@ Wrap common functions up in VMs or containers and enable self-service?
 
 ## Are there any useful resources that people should know about?
 
+**University of Oxford IT research support**
+
 http://it.ox.ac.uk
 
 http://blogs.it.ox.ac.uk/acit-rs-team/
