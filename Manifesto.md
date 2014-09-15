@@ -2,6 +2,7 @@
 * Defining principles
 * Position statement on what is good research software practice
   * Testing, reproducibility, maintainability, VC
+  * incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
 * RSE job progression
 
 * Not tricked into RSE
