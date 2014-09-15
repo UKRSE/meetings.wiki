@@ -17,6 +17,8 @@
 * Career path
 * Promote engineering or promote engineers?
 
+We are RSEs in whole or in part.
+
 1. Contributing to research through creating and maintaining software should be properly recognised as
 credit.
 2. Research grants which contain a significant software component should be evaluated on the software
