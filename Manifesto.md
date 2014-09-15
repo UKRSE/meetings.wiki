@@ -1,0 +1,33 @@
+* Mission Statement
+* Defining principles
+* Position statement on what is good research software practice
+  * Testing, reproducibility, maintainability, VC
+* RSE job progression
+
+* Not tricked into RSE
+* Progression exists
+* Status and relationship with researchers
+* Part of researcher portfolio like teaching and admin?
+
+* What is programming?
+* Do we include technologists of other kinds.
+
+* Avoid sounding self interested?
+* Keep the vision.
+* Career path
+* Promote engineering or promote engineers?
+
+1. Contributing to research through creating and maintaining software should be properly recognised as
+credit.
+2. Research grants which contain a significant software component should be evaluated on the software
+engineering track record of co-investigators with research software engineering credentials alongside
+the research credentials of the PI.
+3. Software should be considered a first-class output of research grants, and evaluated in the REF.
+Winning such grants should be contribute towards career progression within HEIs.
+4. Researchers should use good software engineering practices such as testing, version control, ...
+5. Research grants which deliver software should be available in responsive mode as well as special calls.
+6. Research software engineers are part of the research community.
+7. Almost all researchers create and use software for research. They need to be taught good programming.
+RSEs are the best people to teach software practices to researchers.
+8. Consultancy and advice into grants.
+
