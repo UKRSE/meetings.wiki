@@ -35,7 +35,7 @@ Winning such grants should be contribute towards career progression within HEIs.
 RSEs are the best people to teach software practices to researchers.
 8. Consultancy and advice into grants.
 
-Do we want to take an official position on open vs. closed source? I think most of us are open science, and we could take the position that the quality of the research can only be assessed if the software on which it is based is also subject to review. I think what few studies there are on software "quality" say open vs closed is kind of a wash.
+Do we want to take an official position on open vs. closed source? I think most of us are open science, and we could take the position that the quality of the research can only be assessed if the software on which it is based is also subject to review. I think what few studies there are on software "quality" say open vs closed is kind of a wash. OTOH we don't want to exclude those who work on closed source software for research, but aren't necessarily in a position to set policy.
 
 # Other Issues and Notes
 
