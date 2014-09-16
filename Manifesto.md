@@ -1,14 +1,19 @@
-* Mission Statement
-* Defining principles
-* Position statement on what is good research software practice
-  * Testing, reproducibility, maintainability, VC
-  * incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
-* RSE job progression
+# Mission Statement
 
-* Not tricked into RSE
-* Progression exists
-* Status and relationship with researchers
-* Part of researcher portfolio like teaching and admin?
+In recognition of its increasing importance to research across all scientific and engineering disciplines, and that the quality of such software, for good or ill, directly affects the quality of supported research, this organisation exists to ... 
+
+# Defining principles
+
+# Position statement on what is good research software practice
+* Testing, reproducibility, maintainability, VC
+* incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
+* RSE working conditions and job progression
+  * Not tricked into RSE
+  * Progression exists
+  * Status and relationship with researchers
+  * Part of researcher portfolio like teaching and admin?
+
+# Other Issues and Notes
 
 * What is programming?
 * Do we include technologists of other kinds.
