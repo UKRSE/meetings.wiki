@@ -7,10 +7,15 @@ In recognition of the increasing importance of software to research across all s
 # Position statement on what is good research software practice
 * Testing, reproducibility, maintainability, VC
 * incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
-* RSE working conditions and job progression
-  * Not tricked into RSE
-  * Progression exists
-  * Status and relationship with researchers
+* The development of software should be recognized as a first-class research activity, on par with other
+  activities that might be performed by a researcher or other academic. 
+  * No one should be 'tricked' into becomming an RSE -- job advertisements should accurately state to what
+    degree an advertised research position entails development of software as a core requirement. As a
+    related point PIs should not be afraid that no one will take jobs advertised as RSE, and aspiring
+    researchers should not be afraid that taking a job as an RSE will result in a stagnated career path. 
+  * There should be appropriate recognition of software contributions that are taken into account for career
+    progression for RSEs and those who hole mixed research/RSE positions.
+  * RSEs should be recognized as professionals who hold equal footing with researchers
   * Part of researcher portfolio like teaching and admin?
 
 # Other Issues and Notes
