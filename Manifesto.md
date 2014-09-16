@@ -3,10 +3,6 @@
 In recognition of the increasing importance of software to research across all scientific and engineering disciplines, and the fact that the quality of such software, for good or ill, directly affects the quality of outputs from such research, this organisation exists to encourage the use of good software engineering practice within research teams, and to lobby for proper recognition of the contribution that those who develop and support the development of software make to research.
 
 # Defining principles
-
-# Position statement on what is good research software practice
-* Testing, reproducibility, maintainability, VC
-* incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
 * The development of software should be recognized as a first-class research activity, on par with other
   activities that might be performed by a researcher or other academic. 
   * No one should be 'tricked' into becomming an RSE -- job advertisements should accurately state to what
@@ -18,17 +14,12 @@ In recognition of the increasing importance of software to research across all s
   * RSEs should be recognized as professionals who hold equal footing with researchers
   * Part of researcher portfolio like teaching and admin?
 
-# Other Issues and Notes
+# Position statement on what is good research software practice
 
-* What is programming?
-* Do we include technologists of other kinds.
+* Testing, reproducibility, maintainability, VC
+* incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
 
-* Avoid sounding self interested?
-* Keep the vision.
-* Career path
-* Promote engineering or promote engineers?
-
-We are RSEs in whole or in part.
+# Official Position on Specific Issues
 
 1. Contributing to research through creating and maintaining software should be properly recognised as
 credit.
@@ -43,6 +34,13 @@ Winning such grants should be contribute towards career progression within HEIs.
 7. Almost all researchers create and use software for research. They need to be taught good programming.
 RSEs are the best people to teach software practices to researchers.
 8. Consultancy and advice into grants.
+
+# Other Issues and Notes
+
+* What is programming?
+* Do we include technologists of other kinds.
+* Do not want to sound too self interested
+* We are RSEs in whole or in part.
 
 So far contributing:
 
