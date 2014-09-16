@@ -6,7 +6,7 @@ If you want a particular role or roles, please note it here.
 * Mark Johnson - mark.johnson@it.ox.ac.uk Web Person
 * Dirk Gorissen - dgorissen@gmail.com, Without Portfolio if need be
 * Mark Stillwell - m.stillwell@imperial.ac.uk, Chair, Treasurer, or other as needed
-* Rob Haines - web or without P.
+* Robert Haines - rhaines@manchester.ac.uk, Web or without Portfolio
 * Jonathan Boyle - jonathan.boyle@manchester.ac.uk, publicity, or without p (would consider other roles if not too onerous) 
 
 Available Roles
