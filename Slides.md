@@ -1,0 +1,1 @@
+* Sharif Salah [Google Platform for Research](https://speakerdeck.com/sharifsalah/google-cloud-platform-for-research)
