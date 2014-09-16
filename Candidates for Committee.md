@@ -7,6 +7,7 @@ If you want a particular role or roles, please note it here.
 * Dirk Gorissen - dgorissen@gmail.com, Without Portfolio if need be
 * Mark Stillwell - m.stillwell@imperial.ac.uk, Chair, Treasurer, or other as needed
 * Rob Haines - web or without P.
+* Jonathan Boyle - jonathan.boyle@manchester.ac.uk, publicity, or without p (would consider other roles if not too onerous) 
 
 Available Roles
 
