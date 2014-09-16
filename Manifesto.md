@@ -19,7 +19,7 @@ In recognition of the increasing importance of software to research across all s
 * Testing, reproducibility, maintainability, VC
 * incorporate notes from EMCSR: http://www.software.ac.uk/blog/2014-09-15-what-makes-good-code-good-emcsr-2014
 
-# Official Position on Specific Issues
+# Official Positions on Specific Issues
 
 1. Contributing to research through creating and maintaining software should be properly recognised as
 credit.
@@ -34,6 +34,8 @@ Winning such grants should be contribute towards career progression within HEIs.
 7. Almost all researchers create and use software for research. They need to be taught good programming.
 RSEs are the best people to teach software practices to researchers.
 8. Consultancy and advice into grants.
+
+Do we want to take an official position on open vs. closed source? I think most of us are open science, and we could take the position that the quality of the research can only be assessed if the software on which it is based is also subject to review. I think what few studies there are on software "quality" say open vs closed is kind of a wash.
 
 # Other Issues and Notes
 
