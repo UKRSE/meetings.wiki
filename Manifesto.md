@@ -1,6 +1,6 @@
 # Mission Statement
 
-In recognition of its increasing importance to research across all scientific and engineering disciplines, and that the quality of such software, for good or ill, directly affects the quality of supported research, this organisation exists to ... 
+In recognition of the increasing importance of software to research across all scientific and engineering disciplines, and the fact that the quality of such software, for good or ill, directly affects the quality of outputs from such research, this organisation exists to encourage the use of good software engineering practice within research teams, and to lobby for proper recognition of the contribution that those who develop and support the development of software make to research.
 
 # Defining principles
 
