@@ -9,6 +9,7 @@ If you want a particular role or roles, please note it here.
 * Robert Haines - rhaines@manchester.ac.uk, Web or without Portfolio
 * Jonathan Boyle - jonathan.boyle@manchester.ac.uk, publicity, or without p (would consider other roles if not too onerous) 
 * Cass Johnston - caroline.johnston@kcl.ac.uk, Treasurer or W-P. Maybe Events if I can co-opt extra people to help out.  
+* Adam Witney - awitney@sgul.ac.uk. Maybe events? (not sure what that involves though!)
 
 Available Roles
 
