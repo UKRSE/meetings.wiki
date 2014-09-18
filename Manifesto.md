@@ -1,3 +1,29 @@
+Jonathan: I had a go at an alternative wording (the original version is below). I suggest the manifesto should be universal and timeless. Everything else could be moved onto a page listing potential campaigns, e.g.
+ 
+# Mission statement
+Software is an essential component of most academic research, and the quality of this software directly affects the quality of research. We wish to promote the use of the best software engineering practice within research.
+ 
+# Defining principles
+1. Software development underpins much academic research.
+1. Poor quality software inevitably wastes resources and leads to poor quality research.
+1. The concept of research software engineering need be understood to an appropriate level by all people involved in any research project where software is being written. This is as true for those managing and leading the research as it is true for the actual software developer.
+1. The skills and knowledge required for research software engineering arise at the intersection of software engineering and researching. A mix of research experience and software engineering experience is essential.
+1. The building of a UK RSE community is good for UK research.
+ 
+# Campaigns
+1. Publication of all research software to relevant standards as a research output
+1. Recognition of the RSE job role
+1. Recognition of software as a research output on a par with journal papers, books, etc.
+1. Building the RSE community.
+1. Influencing the research councils
+1. Influencing academic institutions
+ 
+Then we could rank the campaigns based on what is popular. The idea is the manifesto is something we can all agree on, the campaigns we can debate.
+
+Unfortunately not as beautifully worded as the [Agile Manifesto](http://agilemanifesto.org) 
+
+***
+
 # Mission Statement
 
 In recognition of the increasing importance of software to research across all scientific and engineering disciplines, and the fact that the quality of such software, for good or ill, directly affects the quality of outputs from such research, this organisation exists to encourage the use of good software engineering practice within research teams, and to lobby for proper recognition of the contribution that those who develop and support the development of software make to research.
@@ -48,7 +74,7 @@ So far contributing:
 
 Robert Haines
 Dirk Gorrisen
-Johnathan Boyle
+Jonathan Boyle
 Chris Canaam
 Mark Stillwell
 Chris Webb
