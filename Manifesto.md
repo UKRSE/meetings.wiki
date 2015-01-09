@@ -1,7 +1,7 @@
 # Mission statement
 Software is an essential component of most academic research, and the quality of this software directly affects the quality of research. The primary objectives of this organization are to promote the use of the best software engineering practice within research, and to advocate for better career recognition and support for those who perform "Research Software Engineering".
  
-# Defining principlesc
+# Defining principles
 1. Software development underpins much academic research.
 2. Poor quality software inevitably wastes resources and leads to poor quality research.
 3. The concept of research software engineering needs to be understood to an appropriate level by all people involved in any research project where software is being written. This is as true for those managing and leading the research as it is true for the actual software developer.
@@ -9,12 +9,12 @@ Software is an essential component of most academic research, and the quality of
 5. The building of a UK RSE community is good for UK research.
  
 # Campaigns
-1. Publication of all research software to relevant standards as a research output
-2. Recognition of the RSE job role
+1. Publication of all research software to relevant standards as a research output.
+2. Recognition of the RSE job role.
 3. Recognition of software as a research output on a par with journal papers, books, etc.
 4. Building the RSE community.
-5. Influencing the research councils
-6. Influencing academic institutions
+5. Influencing the research councils.
+6. Influencing academic institutions.
  
 Then we could rank the campaigns based on what is popular. The idea is the manifesto is something we can all agree on, the campaigns we can debate.
 
