@@ -7,6 +7,8 @@ Software is an essential component of most academic research, and the quality of
 3. The concept of research software engineering needs to be understood to an appropriate level by all people involved in any research project where software is being written. This is as true for those managing and leading the research as it is true for the actual software developer.
 4. The skills and knowledge required for research software engineering arise at the intersection of software engineering and researching. A mix of research experience and software engineering experience is essential.
 5. The building of a UK RSE community is good for UK research.
+6. Research Software Engineers need opportunities to progress to more senior levels within the research community, with institutions developing appropriate senior and leadership roles.
+7. Software must be supported and maintained beyond the lifetime of one research project if it is to provide sustainable value. This requires stability and continuity for research engineers and technologists.
  
 # Campaigns
 1. Publication of all research software to relevant standards as a research output.
