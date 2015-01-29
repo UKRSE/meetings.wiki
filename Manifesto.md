@@ -3,7 +3,7 @@ Software is an essential component of most academic research, and the quality of
  
 # Defining principles
 1. Software development underpins much academic research.
-2. Poor quality software inevitably wastes resources and leads to poor quality research.
+2. Poor quality software wastes resources and leads to poor quality research.
 3. Software engineering should be valued by all everyone involved in research projects involving coding, including research leaders and managers as well as research staff and students.
 4. The skills and knowledge required for research software engineering arise at the intersection of software engineering and researching. A mix of research experience and software engineering experience is essential.
 5. Software must be supported and maintained beyond the lifetime of one research project if it is to provide sustainable value. This requires stability and continuity for research engineers, programming scientists, and technologists.
@@ -19,8 +19,6 @@ Software is an essential component of most academic research, and the quality of
 6. Influencing academic institutions.
  
 Then we could rank the campaigns based on what is popular. The idea is the manifesto is something we can all agree on, the campaigns we can debate.
-
-Unfortunately not as beautifully worded as the [Agile Manifesto](http://agilemanifesto.org) 
 
 ***
 
