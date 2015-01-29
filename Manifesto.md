@@ -9,7 +9,7 @@ Software is an essential component of most academic research, and the quality of
 5. The building of a UK RSE community is good for UK research.
 6. Researchers who invest time in creating and maintaining research software should receive academic credit for this contribution, which should be valued alongside publications.
 7. Research Software Engineers need opportunities to progress within the research community, with institutions developing appropriate senior and leadership roles, both academic roles and technology-focused roles working closely with academic peers.
-8. Software must be supported and maintained beyond the lifetime of one research project if it is to provide sustainable value. This requires stability and continuity for research engineers and technologists.
+8. Software must be supported and maintained beyond the lifetime of one research project if it is to provide sustainable value. This requires stability and continuity for research engineers, programming scientists, and technologists.
  
 # Campaigns
 1. Publication of all research software to relevant standards as a research output.
