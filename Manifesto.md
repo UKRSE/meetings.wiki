@@ -4,9 +4,9 @@ Software is an essential component of most academic research, and the quality of
 # Defining principles
 1. Software development underpins much academic research.
 2. Poor quality software wastes resources and leads to poor quality research.
-3. Software engineering should be valued by all everyone involved in research projects involving coding, including research leaders and managers as well as research staff and students.
-4. The skills and knowledge required for research software engineering arise at the intersection of software engineering and researching. A mix of research experience and software engineering experience is essential.
-5. Software must be supported and maintained beyond the lifetime of one research project if it is to provide sustainable value. This requires stability and continuity for research engineers, programming scientists, and technologists.
+3. Software engineering should be valued by everyone involved in research projects that involve coding, including leaders and managers as well as staff and students.
+4. The skills and knowledge required for research software engineering arise at the intersection of software engineering and research. A mix of research experience and software engineering experience is essential.
+5. Software must be supported and maintained beyond the lifetime of the research project if it is to provide sustainable value. This requires stability and continuity for research engineers, programming scientists, and technologists.
 6. Researchers who invest time in creating and maintaining research software should receive academic credit for this contribution, which should be valued alongside publications.
 7. Research Software Engineers need opportunities to progress within the research community, with institutions developing appropriate senior and leadership roles, both academic roles and technology-focused roles working closely with academic peers.
  
